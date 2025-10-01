@@ -20,7 +20,7 @@ public class Ejercicio1c extends JFrame{
 		JMenuBar barraMenu = new JMenuBar();
 		setJMenuBar(barraMenu);
 		
-		JMenu menuFichero = new JMenu("Fichero");
+		JMenu menuFichero = new JMenu("Fchero");
 		barraMenu.add(menuFichero);
 		JMenuItem itemMostrar = new JMenuItem("Mostrar");
 		menuFichero.add(itemMostrar);
